@@ -74,11 +74,11 @@
 ## Latest from Out of Memory
 
 <!-- BLOG:START -->
+`2026-12-03` · **[Scrub It Before the Model Sees It](https://jamesconway.dev/blog/scrub-it-before-the-model-sees-it/)**<br>Someone's about to paste a customer's name and email into a prompt. circuit-presidio swaps them for placeholders on your host first. Best effort, honestly.
+
 `2026-12-02` · **[Ten Linux Servers, One File, and a Rollout That Stops](https://jamesconway.dev/blog/ten-linux-servers-one-file/)**<br>Ten servers, one Ansible inventory, one Conn3x circuit. A rollout two at a time that halts at the first broken box, and drift that catches the 3 a.m. fix.
 
 `2026-11-25` · **[Private Chat That Stays Private](https://jamesconway.dev/blog/private-chat-that-stays-private/)**<br>Your team is already pasting work into personal chatbot accounts. One Conn3x apply gives them Open WebUI on a box you control, and every door starts shut.
-
-`2026-11-22` · **[Parsec: 16 Days to Beat Lexbor, and What I'm Building Next](https://jamesconway.dev/blog/parsec-from-html-parser-to-parsing-toolkit/)**<br>Parsec started as the HTML parser Netweir needed. It beat Lexbor on every page in the benchmark, and on every input built to break it. Now it's becoming the parsing foundation for the web I wish I'd had from the start.
 
 [Read the rest on jamesconway.dev →](https://jamesconway.dev/blog/)
 <!-- BLOG:END -->
