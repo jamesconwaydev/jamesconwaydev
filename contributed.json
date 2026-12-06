@@ -181,6 +181,7 @@
 "prometheus/alertmanager",
 "prometheus/node_exporter",
 "prometheus/prometheus",
+"tachyon-cms/.github",
 "tachyon-cms/tachyoncms",
 "tachyon-cms/website",
 "tailscale/tailscale",
