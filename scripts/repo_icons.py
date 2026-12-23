@@ -13,10 +13,10 @@ WIDTH, HEIGHT = 160, 112
 LOGO, LOGO_Y = 60, 14
 LABEL_SIZE = 12
 SKIP = {f"{LOGIN}/{LOGIN}", f"{LOGIN}/.github"}  # profile plumbing, not projects
-HIDE = {"blueprints", "simple-site", "keyparity"}  # tile keys James asked to leave off
-# Yours first, in this order. Anything else follows by stars.
-ORDER = ("conn3xorg", "netweir", "tachyon-cms", "aegis-v2", "sentry-v2",
-         "Sentrello", "ticketslinger", "githard", "blueprints")
+HIDE = {"blueprints", "simple-site"}  # tile keys James asked to leave off
+# My Projects, in James's order. Anything else follows by stars.
+MINE = ("conn3xorg", "netweir", "parsec-html", "tachyon-cms", "aegis-v2", "sentry-v2",
+        "getgithard", "keyparity", "Sentrello", "devstreamhq")
 
 
 def _tile(defs: str, art: str, glow: str) -> str:
@@ -86,9 +86,15 @@ def projects_from(repos: list[PublicRepo]) -> list[Project]:
             found[r.name] = Project(r.name, r.name, r.url, r.stars, None if r.owner == LOGIN else r.avatar_url)
 
     def rank(p: Project):
-        pinned = ORDER.index(p.key) if p.key in ORDER else len(ORDER)
+        pinned = MINE.index(p.key) if p.key in MINE else len(MINE)
         return pinned, -p.stars, p.key.lower()
     return sorted((p for p in found.values() if p.key not in HIDE), key=rank)
+
+
+def split(tiles: list[Project]) -> tuple[list[Project], list[Project]]:
+    """My Projects, then Projects I Contribute To. A personal repo that isn't mine is a fork of an org already listed."""
+    is_org = lambda p: p.url == f"https://github.com/{p.key}"
+    return [p for p in tiles if p.key in MINE], [p for p in tiles if p.key not in MINE and is_org(p)]
 
 
 def fetch_avatar(url: str) -> str:

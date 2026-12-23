@@ -1,6 +1,6 @@
 <!--
   Most of this file is hand-written, but not all of it. Everything between the
-  FEATURED, REPOS and BLOG markers gets rewritten by
+  FEATURED, REPOS, CONTRIB and BLOG markers gets rewritten by
   `python -m scripts.build refresh`, so any edit you make in there will vanish
   on the next run. To bring project cards back, add groups to projects.json
   and a CARDS block.
@@ -31,16 +31,27 @@
 </p>
 <!-- FEATURED:END -->
 
-## Other Projects I Build and Contribute To
+## My Projects
 
 <!-- REPOS:START -->
 <p align="center">
 <a href="https://github.com/conn3xorg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-conn3xorg-dark.svg"><img src="assets/repo-conn3xorg-light.svg" alt="Conn3x" width="132"></picture></a>
 <a href="https://github.com/netweir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-netweir-dark.svg"><img src="assets/repo-netweir-light.svg" alt="Netweir" width="132"></picture></a>
+<a href="https://github.com/parsec-html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-parsec-html-dark.svg"><img src="assets/repo-parsec-html-light.svg" alt="Parsec" width="132"></picture></a>
 <a href="https://github.com/tachyon-cms"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-tachyon-cms-dark.svg"><img src="assets/repo-tachyon-cms-light.svg" alt="TachyonCMS" width="132"></picture></a>
 <a href="https://github.com/jamesconwaydev/aegis-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-aegis-v2-dark.svg"><img src="assets/repo-aegis-v2-light.svg" alt="aegis-v2" width="132"></picture></a>
 <a href="https://github.com/jamesconwaydev/sentry-v2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-sentry-v2-dark.svg"><img src="assets/repo-sentry-v2-light.svg" alt="sentry-v2" width="132"></picture></a>
+<a href="https://github.com/getgithard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-getgithard-dark.svg"><img src="assets/repo-getgithard-light.svg" alt="GitHard" width="132"></picture></a>
+<a href="https://github.com/keyparity"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-keyparity-dark.svg"><img src="assets/repo-keyparity-light.svg" alt="keyparity" width="132"></picture></a>
 <a href="https://github.com/Sentrello"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-sentrello-dark.svg"><img src="assets/repo-sentrello-light.svg" alt="Sentrello" width="132"></picture></a>
+<a href="https://github.com/devstreamhq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-devstreamhq-dark.svg"><img src="assets/repo-devstreamhq-light.svg" alt="DevStream" width="132"></picture></a>
+</p>
+<!-- REPOS:END -->
+
+## Projects I Contribute To
+
+<!-- CONTRIB:START -->
+<p align="center">
 <a href="https://github.com/prometheus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-prometheus-dark.svg"><img src="assets/repo-prometheus-light.svg" alt="Prometheus" width="132"></picture></a>
 <a href="https://github.com/BerriAI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-berriai-dark.svg"><img src="assets/repo-berriai-light.svg" alt="Berri AI" width="132"></picture></a>
 <a href="https://github.com/withastro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-withastro-dark.svg"><img src="assets/repo-withastro-light.svg" alt="Astro" width="132"></picture></a>
@@ -60,15 +71,8 @@
 <a href="https://github.com/linux-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-linux-audit-dark.svg"><img src="assets/repo-linux-audit-light.svg" alt="The Linux Audit Project" width="132"></picture></a>
 <a href="https://github.com/jenkins-infra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jenkins-infra-dark.svg"><img src="assets/repo-jenkins-infra-light.svg" alt="Jenkins Infra" width="132"></picture></a>
 <a href="https://github.com/jenkinsci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jenkinsci-dark.svg"><img src="assets/repo-jenkinsci-light.svg" alt="Jenkins" width="132"></picture></a>
-<a href="https://github.com/parsec-html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-parsec-html-dark.svg"><img src="assets/repo-parsec-html-light.svg" alt="Parsec" width="132"></picture></a>
-<a href="https://github.com/devstreamhq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-devstreamhq-dark.svg"><img src="assets/repo-devstreamhq-light.svg" alt="DevStream" width="132"></picture></a>
-<a href="https://github.com/getgithard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-getgithard-dark.svg"><img src="assets/repo-getgithard-light.svg" alt="GitHard" width="132"></picture></a>
-<a href="https://github.com/jamesconwaydev/advisory-database"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-advisory-database-dark.svg"><img src="assets/repo-advisory-database-light.svg" alt="advisory-database" width="132"></picture></a>
-<a href="https://github.com/jamesconwaydev/cockpit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-cockpit-dark.svg"><img src="assets/repo-cockpit-light.svg" alt="cockpit" width="132"></picture></a>
-<a href="https://github.com/jamesconwaydev/up-for-grabs.net"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-up-for-grabs.net-dark.svg"><img src="assets/repo-up-for-grabs.net-light.svg" alt="up-for-grabs.net" width="132"></picture></a>
-<a href="https://github.com/jamesconwaydev/winget-pkgs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-winget-pkgs-dark.svg"><img src="assets/repo-winget-pkgs-light.svg" alt="winget-pkgs" width="132"></picture></a>
 </p>
-<!-- REPOS:END -->
+<!-- CONTRIB:END -->
 
 ## Latest from Out of Memory
 

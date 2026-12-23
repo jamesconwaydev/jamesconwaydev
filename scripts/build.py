@@ -19,7 +19,7 @@ from scripts.chrome import footer_svg, icon_svg
 from scripts.feature import URL as FEATURE_URL, feature_alt, feature_svg, fetch_org_counts
 from scripts.feed import fetch_feed, parse_feed, posts_markdown, replace_block
 from scripts.header import header_svg
-from scripts.repo_icons import fetch_avatar, needs_avatar, projects_from, tile_filename, tile_svg
+from scripts.repo_icons import fetch_avatar, needs_avatar, projects_from, split, tile_filename, tile_svg
 from scripts.stats import fetch_stats
 from scripts.theme import ROOT
 
@@ -87,14 +87,16 @@ def render(mode: str) -> dict[str, str]:
     posts = parse_feed(fetch_feed())
     stats = fetch_stats(known, token)
     counts = fetch_org_counts(token)
-    tiles = projects_from(stats.repos)
+    mine, contributed = split(projects_from(stats.repos))
+    tiles = mine + contributed
     avatars = {p.key: fetch_avatar(p.avatar_url) for p in tiles if needs_avatar(p)}
 
     readme = (ROOT / "README.md").read_text()
     readme = replace_block(readme, featured_block(counts), "FEATURED")
     if slugs:  # no card groups in projects.json, no CARDS block in the README
         readme = replace_block(readme, cards_block(projects, repos), "CARDS")
-    readme = replace_block(readme, icons_block(tiles), "REPOS")
+    readme = replace_block(readme, icons_block(mine), "REPOS")
+    readme = replace_block(readme, icons_block(contributed), "CONTRIB")
     files = {
         "README.md": replace_block(readme, posts_markdown(posts), "BLOG"),
         "contributed.json": json.dumps(sorted(r.slug for r in stats.repos), indent=0) + "\n",

@@ -1,7 +1,7 @@
 import unittest
 import xml.etree.ElementTree as ET
 
-from scripts.repo_icons import LOGOS, Project, needs_avatar, projects_from, tile_svg
+from scripts.repo_icons import LOGOS, Project, needs_avatar, projects_from, split, tile_svg
 from scripts.stats import LOGIN, PublicRepo
 from tests.support import assert_self_contained
 
@@ -21,9 +21,16 @@ class RepoIconsTest(unittest.TestCase):
         self.assertEqual([p.key for p in tiles], ["aegis-v2"])
 
     def test_hidden_projects_get_no_tile(self):
-        tiles = projects_from([repo("keyparity", "keyparity"), repo(LOGIN, "blueprints", org=False),
+        tiles = projects_from([repo(LOGIN, "blueprints", org=False),
                                repo("mrpinkapps", "simple-site", org=False), repo("netweir", "netweir")])
         self.assertEqual([p.key for p in tiles], ["netweir"])
+
+    def test_mine_then_contributed_and_forks_dropped(self):
+        tiles = projects_from([repo("microsoft", "winget-pkgs", 9000), repo(LOGIN, "winget-pkgs", org=False),
+                               repo("keyparity", "keyparity"), repo("conn3xorg", "conn3x"), repo(LOGIN, "aegis-v2", org=False)])
+        mine, contributed = split(tiles)
+        self.assertEqual([p.key for p in mine], ["conn3xorg", "aegis-v2", "keyparity"])
+        self.assertEqual([p.key for p in contributed], ["microsoft"])
 
     def test_yours_first_then_by_stars(self):
         tiles = projects_from([repo("big", "x", 9000), repo("small", "y", 1), repo("netweir", "netweir", 6)])
