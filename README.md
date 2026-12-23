@@ -9,7 +9,7 @@
 <p align="center">
 <a href="https://jamesconway.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="James Conway's website. I build software that solves real problems. Self-hosted business software, high-performance developer tools, linux and windows infrastructure."></picture></a>
 </p>
-
+<h3>I build things, release them, and share what I learn along the way. Follow along if you're interested in infrastructure, Rust, Go, Linux, and building software that solves actual problems.</h3>
 <p align="center">
 <a href="https://jamesconway.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-web-dark.svg"><img src="assets/icon-web-light.svg" alt="jamesconway.dev" width="48"></picture></a>
 <a href="https://www.linkedin.com/in/jamesjconway/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" alt="James Conway on LinkedIn" width="48"></picture></a>
