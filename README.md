@@ -77,11 +77,11 @@
 ## Latest from Out of Memory
 
 <!-- BLOG:START -->
+`2026-12-23` · **[2026: The Year I Built Every Tool I Was Missing](https://jamesconway.dev/blog/2026-year-in-review/)**<br>Between 9 October and 9 November I started nine open-source projects, and every one began with something I needed and couldn't find. Here's where each one landed, where it's heading in 2027, and what building them taught me.
+
 `2026-12-09` · **[Full IaCC Is Coming Early, and I Want to Hear From You](https://jamesconway.dev/blog/conn3x-full-iacc-ahead-of-schedule/)**<br>Three weeks after the 59-day countdown, Conn3x is ahead of schedule. What shipped, what's left, a new YouTube channel, and three questions for you.
 
 `2026-12-03` · **[Scrub It Before the Model Sees It](https://jamesconway.dev/blog/scrub-it-before-the-model-sees-it/)**<br>Someone's about to paste a customer's name and email into a prompt. circuit-presidio swaps them for placeholders on your host first. Best effort, honestly.
-
-`2026-12-02` · **[Ten Linux Servers, One File, and a Rollout That Stops](https://jamesconway.dev/blog/ten-linux-servers-one-file/)**<br>Ten servers, one Ansible inventory, one Conn3x circuit. A rollout two at a time that halts at the first broken box, and drift that catches the 3 a.m. fix.
 
 [Read the rest on jamesconway.dev →](https://jamesconway.dev/blog/)
 <!-- BLOG:END -->
